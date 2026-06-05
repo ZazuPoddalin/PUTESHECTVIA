@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Отзывы | Travel World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* Шапка */
+
+header{
+    background:#fff;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#4a90e2;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#4a90e2;
+}
+
+/* Баннер */
+
+.hero{
+    height:300px;
+    background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url("image/back.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+/* Отзывы */
+
+.reviews-section{
+    max-width:1200px;
+    margin:60px auto;
+    padding:0 20px;
+}
+
+.reviews-title{
+    text-align:center;
+    color:#4a90e2;
+    margin-bottom:40px;
+    font-size:36px;
+}
+
+.reviews{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.review-card{
+    background:white;
+    width:320px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.review-card:hover{
+    transform:translateY(-8px);
+}
+
+.review-card h3{
+    color:#00796b;
+    margin-bottom:10px;
+}
+
+.stars{
+    color:#ffc107;
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+.review-card p{
+    line-height:1.6;
+}
+
+/* Форма */
+
+.form-section{
+    max-width:700px;
+    margin:60px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.form-section h2{
+    text-align:center;
+    color:#4a90e2;
+    margin-bottom:20px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#4a90e2;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2c7be5;
+}
+
+/* Подвал */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Travel World</div>
+
+```
+<nav>
+    <ul>
+        <li><a href="travelia.html">Главная</a></li>
+        <li><a href="kontakti.html">Контакты</a></li>
+        <li><a href="bileti.html">Быстрая покупка билета</a></li>
+    </ul>
+</nav>
+```
+
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Отзывы клиентов</h1>
+        <p>Узнайте, что говорят наши путешественники</p>
+    </div>
+</section>
+
+<section class="reviews-section">
+
+```
+<h2 class="reviews-title">Что говорят о нас</h2>
+
+<div class="reviews">
+
+    <div class="review-card">
+        <h3>Мария Иванова</h3>
+        <div class="stars">★★★★★</div>
+        <p>
+            Отличный сервис! Забронировала поездку в Париж за несколько минут.
+            Всё прошло идеально, рекомендую.
+        </p>
+    </div>
+
+    <div class="review-card">
+        <h3>Дмитрий Смирнов</h3>
+        <div class="stars">★★★★★</div>
+        <p>
+            Очень удобный сайт. Нашёл выгодные билеты в Рим и сэкономил
+            приличную сумму.
+        </p>
+    </div>
+
+    <div class="review-card">
+        <h3>Анна Петрова</h3>
+        <div class="stars">★★★★☆</div>
+        <p>
+            Большой выбор направлений и приятный интерфейс.
+            Буду пользоваться ещё.
+        </p>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section class="form-section">
+
+```
+<h2>Оставить отзыв</h2>
+
+<form>
+    <input type="text" placeholder="Ваше имя" required>
+
+    <textarea rows="5"
+    placeholder="Поделитесь своими впечатлениями..."
+    required></textarea>
+
+    <button type="submit">Отправить отзыв</button>
+</form>
+```
+
+</section>
+
+<footer>
+    © 2026 Travel World. Все права защищены.
+</footer>
+
+</body>
+</html>

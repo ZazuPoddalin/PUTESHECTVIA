@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Быстрая покупка билета | Travel World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f7fa;
+}
+
+/* Шапка */
+
+header{
+    background:#fff;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#4a90e2;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#4a90e2;
+}
+
+/* Баннер */
+
+.hero{
+    height:350px;
+    background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url("image/back.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* Форма */
+
+.ticket-section{
+    max-width:700px;
+    margin:-60px auto 60px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+.ticket-section h2{
+    text-align:center;
+    color:#4a90e2;
+    margin-bottom:25px;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:bold;
+}
+
+input,
+select{
+    width:100%;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#4a90e2;
+    box-shadow:0 0 10px rgba(74,144,226,.3);
+}
+
+.btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#4a90e2;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#2c7be5;
+}
+
+/* Преимущества */
+
+.features{
+    max-width:1200px;
+    margin:0 auto 80px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.feature{
+    width:300px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.feature h3{
+    color:#4a90e2;
+    margin-bottom:10px;
+}
+
+/* Подвал */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Travel World</div>
+
+```
+<nav>
+    <ul>
+        <li><a href="travelia.html">Главная</a></li>
+        <li><a href="kontakti.html">Контакты</a></li>
+        <li><a href="otzivi.html">Отзывы</a></li>
+    </ul>
+</nav>
+```
+
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Быстрая покупка билета</h1>
+        <p>Выберите направление и найдите лучшие предложения</p>
+    </div>
+</section>
+
+<section class="ticket-section">
+
+```
+<h2>Поиск авиабилетов</h2>
+
+<form>
+
+    <div class="form-group">
+        <label>Откуда</label>
+        <input type="text" placeholder="Москва">
+    </div>
+
+    <div class="form-group">
+        <label>Куда</label>
+        <input type="text" placeholder="Париж">
+    </div>
+
+    <div class="form-group">
+        <label>Дата вылета</label>
+        <input type="date">
+    </div>
+
+    <div class="form-group">
+        <label>Количество пассажиров</label>
+        <select>
+            <option>1 пассажир</option>
+            <option>2 пассажира</option>
+            <option>3 пассажира</option>
+            <option>4 пассажира</option>
+        </select>
+    </div>
+
+    <button class="btn" type="submit">
+        Найти билеты
+    </button>
+
+</form>
+```
+
+</section>
+
+<section class="features">
+
+```
+<div class="feature">
+    <h3>✈ Быстрый поиск</h3>
+    <p>Находите лучшие предложения за несколько секунд.</p>
+</div>
+
+<div class="feature">
+    <h3>💳 Безопасная оплата</h3>
+    <p>Ваши данные надежно защищены.</p>
+</div>
+
+<div class="feature">
+    <h3>🌍 Более 100 стран</h3>
+    <p>Огромный выбор направлений для путешествий.</p>
+</div>
+```
+
+</section>
+
+<footer>
+    © 2026 Travel World. Все права защищены.
+</footer>
+
+</body>
+</html>
